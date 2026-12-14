@@ -1,0 +1,25 @@
+# Themenplan WhatsApp-Status
+
+Rhythmus: Mo, Mi, Fr um 7:30 (Europe/Berlin). Rubriken: Mo „Zahl der Woche“, Mi „Wissen kompakt“, Fr „Aus der Region“.
+Einmal pro Woche (meist Mo) pointierte Variante: Behauptung + Wendung auf Orange-Fläche + „Antworte mit STICHWORT“.
+Leitfaden (Quelle der Regeln): https://claude.ai/artifact/WME41Y9JkXsscd1K44xvW3
+
+Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine füllt die geplante Aufgabe selbst.
+
+| Datum | Rubrik | Thema | Kernaussage | Stichwort | Quelle | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mi 16.12.2026 | Wissen kompakt | Frage an dich | Was zahlst du pro kWh? Antworte mit deiner Zahl | Zahl | ADAC 9.12.2026 | erledigt |
+| Fr 18.12.2026 | Aus der Region | Vereinsaktion | 500 € pro abgeschlossenem Vertrag für deinen Verein, ab 5 Verträgen Sachprämie | VEREIN | eigenes Infoblatt | offen |
+| Mo 21.12.2026 | Zahl der Woche | Stromsteuer sinkt | Von 2,05 auf 0,1 ct/kWh, rund 93 € im Jahr bei 4.000 kWh, wenn der Anbieter weitergibt | CHECK | https://www.adac.de/news/neu-in-2027-aenderungen-fuer-hausbesitzer/ | offen |
+| Mi 23.12.2026 | Wissen kompakt | Heizungsförderung | 16 % Klimabonus nur für Anträge bis 31.1.2027, danach 12 % | WÄRME | ADAC (s. o.) | offen |
+| Fr 25.12.2026 | Gruß | Weihnachten | Ruhiger Gruß von Daniel und Mario, kein Verkauf | – | – | offen |
+| Mo 28.12.2026 | Zahl der Woche | Preiserhöhungen | Grundversorger: Strom im Schnitt +8 %, Gas +14 % bis Februar | CHECK | ADAC (s. o.) | offen |
+| Mi 30.12.2026 | Wissen kompakt | Einspeisevergütung 2027 | 7 ct/kWh für neue Anlagen bis 20 kWp, 20 Jahre fest (Bundesrat/EU-Genehmigung prüfen) | DACH | https://www.verbraucherzentrale-brandenburg.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401 | offen |
+| Fr 01.01.2027 | Gruß | Neujahr | Danke für 2026, gutes neues Jahr | – | – | offen |
+| Mo 04.01.2027 | Zahl der Woche | CO₂-Preis | 55 bis 65 € je Tonne, Heizen mit Gas und Öl wird teurer | WÄRME | ADAC (s. o.) | offen |
+| Mi 06.01.2027 | Wissen kompakt | Mythos vs. Fakt | „Bei 7 ct lohnt PV nicht.“ Fakt: jede selbst genutzte kWh spart bis zu 36,70 ct (EnBW-Grundversorgung ab 1.1.) | SPEICHER | https://www.enbw.com/presse/enbw-strompreis-gaspreis-anpassung-2027.html | offen |
+| Fr 08.01.2027 | Aus der Region | Einblick vor Ort | Foto von Montage/Beratung im Unterallgäu (nur wenn Daniel ein Foto liefert, sonst Region-Thema) | DACH | eigenes Foto | offen |
+| Mo 11.01.2027 | Zahl der Woche | Förderung in Euro | Beispiel Wärmepumpe: 12.880 € Zuschuss bis 31.1., danach 11.445 € | WÄRME | https://www.energie-gestalter.de/foerderkuerzung-2027-ab-1-februar-heizungsfoerderung-gekuerzt/ | offen |
+| Mi 13.01.2027 | Wissen kompakt | Speicher | Gespeicherter Solarstrom darf ab 2027 vergütet eingespeist werden | SPEICHER | Verbraucherzentrale (s. o.) | offen |
+| Fr 15.01.2027 | Aus der Region | Vereinsaktion | Erinnerung 500 € für deinen Verein | VEREIN | eigenes Infoblatt | offen |
+| Mo 26.01.2027 | Zahl der Woche | Countdown | Noch 5 Tage: 16 % Klimabonus | WÄRME | ADAC (s. o.) | offen |
