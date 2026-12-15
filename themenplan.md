@@ -1,12 +1,13 @@
 # Themenplan WhatsApp-Status
 
 Rhythmus: Mo, Mi, Fr um 7:30 (Europe/Berlin). Rubriken: Mo „Zahl der Woche“, Mi „Wissen kompakt“, Fr „Aus der Region“.
-Einmal pro Woche (meist Mo) pointierte Variante: Behauptung + Wendung auf Orange-Fläche + „Antworte mit STICHWORT“.
+Einmal pro Woche (meist Mo) pointierte Variante: Behauptung + Wendung auf Orange-Fläche.
+Kein Stichwort im WhatsApp-Status (Daniel, 15.12.2026): unten immer die Leiste „Fragen? Schreib mir einfach.“ und „Unverbindlich · persönlich · bei dir vor Ort“. Stichwörter nur für Instagram.
 Leitfaden (Quelle der Regeln): https://claude.ai/artifact/WME41Y9JkXsscd1K44xvW3
 
 Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine füllt die geplante Aufgabe selbst.
 
-| Datum | Rubrik | Thema | Kernaussage | Stichwort | Quelle | Status |
+| Datum | Rubrik | Thema | Kernaussage | Stichwort (nur Instagram) | Quelle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mo 14.12.2026 | Wissen kompakt | Frage an dich | Was zahlst du pro kWh? Antworte mit deiner Zahl | Zahl | ADAC 9.12.2026 | erledigt |
 | Mi 16.12.2026 | Wissen kompakt | Heizungsförderung | 16 % Klimabonus nur für Anträge bis 31.1.2027, danach 12 % | WÄRME | KfW 458, geprüft 15.12.2026 | erledigt |
