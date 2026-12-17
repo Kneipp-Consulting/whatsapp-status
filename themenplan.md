@@ -11,7 +11,7 @@ Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine fül
 | --- | --- | --- | --- | --- | --- | --- |
 | Mo 14.12.2026 | Wissen kompakt | Frage an dich | Was zahlst du pro kWh? Antworte mit deiner Zahl | Zahl | ADAC 9.12.2026 | erledigt |
 | Mi 16.12.2026 | Wissen kompakt | Heizungsförderung | 16 % Klimabonus nur für Anträge bis 31.1.2027, danach 12 % | WÄRME | KfW 458, geprüft 15.12.2026 | erledigt |
-| Fr 18.12.2026 | Aus der Region | Vereinsaktion | 500 € pro abgeschlossenem Vertrag für deinen Verein, ab 5 Verträgen Sachprämie | VEREIN | eigenes Infoblatt | offen |
+| Fr 18.12.2026 | Aus der Region | Vereinsaktion | 500 € pro abgeschlossenem Vertrag für deinen Verein, ab 5 Verträgen Sachprämie | VEREIN | eigenes Infoblatt | erledigt |
 | Mo 21.12.2026 | Zahl der Woche | Stromsteuer sinkt | Von 2,05 auf 0,1 ct/kWh, rund 93 € im Jahr bei 4.000 kWh, wenn der Anbieter weitergibt | CHECK | https://www.adac.de/news/neu-in-2027-aenderungen-fuer-hausbesitzer/ | offen |
 | Mi 23.12.2026 | Wissen kompakt | Mythos vs. Fakt | „Bei 7 ct lohnt PV nicht.“ Fakt: jede selbst genutzte kWh spart bis zu 36,70 ct (EnBW-Grundversorgung ab 1.1.) | SPEICHER | https://www.enbw.com/presse/enbw-strompreis-gaspreis-anpassung-2027.html | offen |
 | Fr 25.12.2026 | Gruß | Weihnachten | Ruhiger Gruß von Daniel und Mario, kein Verkauf | – | – | offen |
