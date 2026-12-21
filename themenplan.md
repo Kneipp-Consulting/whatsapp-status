@@ -2,7 +2,8 @@
 
 Rhythmus: Mo, Mi, Fr um 7:30 (Europe/Berlin). Rubriken: Mo „Zahl der Woche“, Mi „Wissen kompakt“, Fr „Aus der Region“.
 Einmal pro Woche (meist Mo) pointierte Variante: Behauptung + Wendung auf Orange-Fläche.
-Kein Stichwort im WhatsApp-Status (Daniel, 15.12.2026): unten immer die Leiste „Fragen? Schreib mir einfach.“ und „Unverbindlich · persönlich · bei dir vor Ort“. Stichwörter nur für Instagram.
+Kein Stichwort im WhatsApp-Status (Daniel, 15.12.2026): unten immer die Leiste „Fragen? Antworte einfach.“ (kanalneutral seit 21.12.2026) und „Unverbindlich · persönlich · bei dir vor Ort“. Stichwörter nur für Instagram-Feed/Reels.
+Die Bilder laufen auch als Instagram-Story auf @hausenergie.partner (direkt in der App geteilt, nicht über Metricool). Deshalb keine kanalspezifischen Formulierungen (kein „schreib mir/uns“, kein „WhatsApp“, kein „Link in Bio“).
 Leitfaden (Quelle der Regeln): https://claude.ai/artifact/WME41Y9JkXsscd1K44xvW3
 
 Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine füllt die geplante Aufgabe selbst.
