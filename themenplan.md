@@ -4,6 +4,7 @@ Rhythmus: Mo, Mi, Fr um 7:30 (Europe/Berlin). Rubriken: Mo „Zahl der Woche“,
 Einmal pro Woche (meist Mo) pointierte Variante: Behauptung + Wendung auf Orange-Fläche.
 Kein Stichwort im WhatsApp-Status (Daniel, 15.12.2026): unten immer die Leiste „Fragen? Antworte einfach.“ (kanalneutral seit 21.12.2026) und „Unverbindlich · persönlich · bei dir vor Ort“. Stichwörter nur für Instagram-Feed/Reels.
 Die Bilder laufen auch als Instagram-Story auf @hausenergie.partner (direkt in der App geteilt, nicht über Metricool). Deshalb keine kanalspezifischen Formulierungen (kein „schreib mir/uns“, kein „WhatsApp“, kein „Link in Bio“).
+Kein Ich und kein Wir auf dem Bild (Daniel, 21.12.2026): Texte sprechen nur den Betrachter mit Du an, z. B. „Lass ihn kurz prüfen.“ statt „Ich sag dir, ob er fair ist.“, „Kurz nachgerechnet:“ statt „Wir rechnen nach“. Grüße werden mit „Daniel & Mario“ unterschrieben statt „wir wünschen“.
 Leitfaden (Quelle der Regeln): https://claude.ai/artifact/WME41Y9JkXsscd1K44xvW3
 
 Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine füllt die geplante Aufgabe selbst.
@@ -15,7 +16,7 @@ Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine fül
 | Fr 18.12.2026 | Aus der Region | Vereinsaktion | 500 € pro abgeschlossenem Vertrag für deinen Verein, ab 5 Verträgen Sachprämie | VEREIN | eigenes Infoblatt | erledigt |
 | Mo 21.12.2026 | Zahl der Woche | Stromsteuer sinkt | Fokus: bringt im Endeffekt kaum Entlastung. Senkung von 2,05 auf 0,1 ct/kWh sind nur rund 93 € im Jahr bei 4.000 kWh, und du bleibst vom Anbieter abhängig, ob er sie überhaupt weitergibt | CHECK | https://www.adac.de/news/neu-in-2027-aenderungen-fuer-hausbesitzer/ (Bundesrat 18.12.2026, geprüft 20.12.2026) | erledigt |
 | Mi 23.12.2026 | Wissen kompakt | Mythos vs. Fakt | „Bei 7 ct lohnt PV nicht.“ Fakt: Fokus Eigenverbrauch, nicht Einspeisung. Ein Speicher erhöht den Eigenverbrauch, jede selbst genutzte kWh spart bis zu 36,70 ct (EnBW-Grundversorgung ab 1.1.). Wird der Speicher größer ausgelegt, kann er zusätzlich am Strommarkt Geld verdienen | SPEICHER | https://www.enbw.com/presse/enbw-strompreis-gaspreis-anpassung-2027.html | offen |
-| Fr 25.12.2026 | Gruß | Weihnachten | Ruhiger Gruß von Daniel und Mario, kein Verkauf | – | – | offen |
+| Fr 25.12.2026 | Gruß | Weihnachten | Ruhiger Gruß, unterschrieben „Daniel & Mario“ (ohne Ich/Wir), kein Verkauf | – | – | offen |
 | Mo 28.12.2026 | Zahl der Woche | Preiserhöhungen | Grundversorger: Strom im Schnitt +8 %, Gas +14 % bis Februar | CHECK | ADAC (s. o.) | offen |
 | Mi 30.12.2026 | Wissen kompakt | Einspeisevergütung 2027 | 7 ct/kWh für neue Anlagen bis 20 kWp, 20 Jahre fest (Bundesrat/EU-Genehmigung prüfen) | DACH | https://www.verbraucherzentrale-brandenburg.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401 | offen |
 | Fr 01.01.2027 | Gruß | Neujahr | Danke für 2026, gutes neues Jahr | – | – | offen |
