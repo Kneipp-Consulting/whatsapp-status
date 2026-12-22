@@ -18,7 +18,7 @@ Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine fül
 | Mi 23.12.2026 | Wissen kompakt | „PV lohnt sich nicht.“ Doch. | Netzstrom kostet im Schnitt rund 37 ct/kWh (inkl. Grundpreis). 1. Eigener Strom, 2. mit Speicher mehr Eigenverbrauch, 3. mit größerem Speicher bleibt was für die Direktvermarktung. Ohne 7 ct (Daniel, 22.12.2026) | SPEICHER | https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf | erledigt |
 | Fr 25.12.2026 | Gruß | Weihnachten | Ruhiger Gruß, unterschrieben „Daniel & Mario“ (ohne Ich/Wir), kein Verkauf | – | – | offen |
 | Mo 28.12.2026 | Zahl der Woche | Preiserhöhungen | Grundversorger: Strom im Schnitt +8 %, Gas +14 % bis Februar | CHECK | ADAC (s. o.) | offen |
-| Mi 30.12.2026 | Wissen kompakt | Einspeisevergütung 2027 | 7 ct/kWh für neue Anlagen bis 20 kWp, 20 Jahre fest (Bundesrat/EU-Genehmigung prüfen) | DACH | https://www.verbraucherzentrale-brandenburg.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401 | offen |
+| Mi 30.12.2026 | Wissen kompakt | Was macht ein größerer Speicher? | Erst deckt er mehr vom eigenen Verbrauch, der Rest kann in die Direktvermarktung: günstig laden, teuer verkaufen. Marktpreis statt fester Vergütung, Erlöse schwanken, keine Zusage. Regeln zur Netzladung neu prüfen (ersetzt „Einspeisevergütung 2027: 7 ct“, 22.12.2026) | SPEICHER | https://www.cleanthinking.de/mispel/ | offen |
 | Fr 01.01.2027 | Gruß | Neujahr | Danke für 2026, gutes neues Jahr | – | – | offen |
 | Mo 04.01.2027 | Zahl der Woche | CO₂-Preis | 55 bis 65 € je Tonne, Heizen mit Gas und Öl wird teurer | WÄRME | ADAC (s. o.) | offen |
 | Mi 06.01.2027 | Wissen kompakt | frei | Thema wählt die geplante Aufgabe | – | – | offen |
