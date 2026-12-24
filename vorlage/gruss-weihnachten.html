@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&family=Manrope:wght@500;600&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#0b4544;font-family:Manrope,sans-serif;color:#fff;position:relative;overflow:hidden}
+.wrap{position:absolute;left:96px;right:96px;top:250px;bottom:360px;display:flex;flex-direction:column}
+.logo{height:92px;width:auto;align-self:flex-start;display:block}
+h1{font:600 128px/1.06 Sora;letter-spacing:-4px;margin-top:96px}
+.sub{font:500 44px/1.45 Manrope;color:#dfece8;margin-top:44px}
+.sign{font:600 46px/1.2 Sora;letter-spacing:-1px;margin-top:40px}
+.szene{margin-top:auto;display:block;width:888px;height:430px;overflow:visible}
+</style></head><body>
+<div class="wrap">
+<img class="logo" src="logo-weiss.png">
+<h1>Frohe<br>Weihnachten.</h1>
+<p class="sub">Ruhige Tage, ein warmes Zuhause<br>und Zeit füreinander.</p>
+<p class="sign">Daniel &amp; Mario</p>
+<svg class="szene" viewBox="0 0 888 430">
+  <!-- Schnee -->
+  <g fill="#dfece8" opacity=".55">
+    <circle cx="60" cy="120" r="6"/><circle cx="150" cy="40" r="5"/><circle cx="250" cy="150" r="5"/>
+    <circle cx="640" cy="90" r="6"/><circle cx="730" cy="30" r="5"/><circle cx="850" cy="110" r="6"/>
+    <circle cx="560" cy="25" r="5"/><circle cx="330" cy="50" r="6"/>
+  </g>
+  <!-- Bäume -->
+  <g fill="#073837">
+    <path d="M150 150 L205 250 H182 L232 340 H68 L118 250 H95 Z"/><rect x="138" y="335" width="24" height="60"/>
+    <path d="M745 110 L808 225 H782 L840 340 H650 L708 225 H682 Z"/><rect x="732" y="335" width="26" height="60"/>
+  </g>
+  <!-- Haus -->
+  <path d="M444 90 L610 225 V395 H278 V225 Z" fill="#f8f7f3"/>
+  <path d="M252 246 L444 90 L636 246" fill="none" stroke="#e5ebde" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Fenster: einzige Orange-Fläche -->
+  <rect x="384" y="232" width="120" height="112" rx="14" fill="#d97832"/>
+  <path d="M444 232 V344 M384 288 H504" stroke="#f8f7f3" stroke-width="8"/>
+  <!-- Schneedecke -->
+  <path d="M-96 400 C120 345 330 365 500 380 S820 395 984 360 V790 H-96 Z" fill="#dfece8"/>
+</svg>
+</div>
+</body></html>
