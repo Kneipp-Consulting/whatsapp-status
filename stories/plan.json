@@ -1,0 +1,14 @@
+[
+ {"datum":"2026-12-29","pill":"UMFRAGE","headline":"Womit heizt du gerade?","orange":"Tipp auf deine Antwort.","klein":"","quelle":"",
+  "sticker":"Umfrage","sticker_text":"Womit heizt du gerade?","antworten":["Öl","Gas","Holz","Wärmepumpe"],"richtig":""},
+ {"datum":"2026-12-31","pill":"FRAGERUNDE","headline":"Was wolltest du einen PV\u2011Berater schon immer fragen?","orange":"Schreib’s einfach rein.","klein":"","quelle":"",
+  "sticker":"Fragen","sticker_text":"Deine Frage","antworten":[],"richtig":""},
+ {"datum":"2027-01-05","pill":"QUIZ","headline":"Stromausfall. Läuft dein Solardach weiter?","orange":"Tipp mal.","klein":"","quelle":"",
+  "sticker":"Quiz","sticker_text":"Läuft es weiter?","antworten":["Ja","Nein","Nur mit Notstrom"],"richtig":"Nur mit Notstrom"},
+ {"datum":"2027-01-07","pill":"UMFRAGE","headline":"Wie alt ist dein Haus?","orange":"Tipp auf deine Antwort.","klein":"","quelle":"",
+  "sticker":"Umfrage","sticker_text":"Wie alt ist dein Haus?","antworten":["Vor 1980","1980 bis 2000","Nach 2000"],"richtig":""},
+ {"datum":"2027-01-12","pill":"QUIZ","headline":"Wie teuer war Strom am 3.\u00a0Dezember?","orange":"An der Börse, 16 bis 17 Uhr","klein":"","quelle":"Börsenpreis pro kWh ohne Netzentgelte und Steuern. Daten: aWATTar/EPEX Spot, 3.12.2026",
+  "sticker":"Quiz","sticker_text":"Was schätzt du?","antworten":["34 ct","58 ct","94 ct"],"richtig":"94 ct"},
+ {"datum":"2027-01-28","pill":"HEIZUNGSFÖRDERUNG","headline":"Noch 3 Tage.","orange":"Danach bis zu 1.435 € weniger","klein":"Für den höheren Zuschuss zur Wärmepumpe zählt der Tag, an dem dein Antrag bei der KfW eingeht.","quelle":"Beispiel: Selbstnutzer mit Klimabonus, ohne Einkommensbonus. KfW 458, Stand 26.12.2026",
+  "sticker":"Countdown","sticker_text":"Förder-Stichtag","antworten":[],"richtig":"","zusatz":"Datum: 31.1.2027"}
+]

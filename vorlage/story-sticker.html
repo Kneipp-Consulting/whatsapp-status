@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&family=Manrope:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{width:1080px;height:1920px;background:#0b4544;font-family:Manrope,sans-serif;color:#fff;position:relative;overflow:hidden}}
+.haus{{position:absolute;left:0;top:0}}
+.wrap{{position:absolute;left:96px;right:96px;top:250px}}
+.logo{{height:92px;display:block}}
+.pill{{display:inline-block;margin-top:48px;background:#e5ebde;color:#0b4544;font:700 30px Manrope;letter-spacing:2px;padding:14px 30px;border-radius:100px}}
+h1{{font:600 {groesse}px/1.08 Sora;letter-spacing:-3px;margin-top:32px;text-wrap:balance}}
+.orange{{display:inline-block;background:#d97832;color:#20292b;font:600 44px/1.2 Sora;letter-spacing:-1px;padding:16px 30px 20px;border-radius:14px;margin-top:36px}}
+.klein{{font:500 38px/1.4 Manrope;color:#dfece8;margin-top:32px;text-wrap:balance}}
+.quelle{{position:absolute;left:96px;right:96px;bottom:366px;text-align:center;font:400 24px/1.4 Manrope;color:#dfece8;text-wrap:balance}}
+</style></head><body>
+<!-- Platz für den Sticker: etwa y 900 bis 1480, bleibt frei -->
+<svg class="haus" width="1080" height="1920" fill="none" stroke="#125250" stroke-width="64" stroke-linejoin="round"><path d="M150 1990V1370L540 1030L930 1370V1990"/></svg>
+<div class="wrap">
+<img class="logo" src="logo-weiss.png" alt="">
+<div class="pill">{pill}</div>
+<h1>{headline}</h1>
+<div class="orange">{orange}</div>
+{klein}
+</div>
+{quelle}
+</body></html>
