@@ -20,10 +20,10 @@ Status: `erledigt` = Bild ist gepostet bzw. liegt im Archiv. Offene Termine fül
 | Mo 28.12.2026 | Zahl der Woche | Preiserhöhungen | Grundversorger: Strom im Schnitt +8 %, Gas +14 % bis Februar | CHECK | ADAC (s. o.) | offen |
 | Mi 30.12.2026 | Wissen kompakt | Was macht ein größerer Speicher? | Erst deckt er mehr vom eigenen Verbrauch, der Rest kann in die Direktvermarktung: günstig laden, teuer verkaufen. Marktpreis statt fester Vergütung, Erlöse schwanken, keine Zusage. Regeln zur Netzladung neu prüfen (ersetzt „Einspeisevergütung 2027: 7 ct“, 22.12.2026) | SPEICHER | https://www.cleanthinking.de/mispel/ | offen |
 | Fr 01.01.2027 | Gruß | Neujahr | Danke für 2026, gutes neues Jahr | – | – | offen |
-| Mo 04.01.2027 | Zahl der Woche | CO₂-Preis | 55 bis 65 € je Tonne, Heizen mit Gas und Öl wird teurer | WÄRME | ADAC (s. o.) | offen |
+| Mo 04.01.2027 | Zahl der Woche | CO₂-Preis | 2027 weiter 55 bis 65 € je Tonne, gleiche Spanne wie 2026. Nicht schreiben, dass Heizen dadurch teurer wird. Ab 2028 EU-Emissionshandel, Preis offen (korrigiert 27.12.2026) | WÄRME | ADAC (s. o.) | offen |
 | Mi 06.01.2027 | Wissen kompakt | frei | Thema wählt die geplante Aufgabe | – | – | offen |
 | Fr 08.01.2027 | Aus der Region | Einblick vor Ort | Foto von Montage/Beratung im Unterallgäu (nur wenn Daniel ein Foto liefert, sonst Region-Thema) | DACH | eigenes Foto | offen |
 | Mo 11.01.2027 | Zahl der Woche | Förderung in Euro | Beispiel Wärmepumpe: 12.880 € Zuschuss bis 31.1., danach 11.445 € | WÄRME | https://www.energie-gestalter.de/foerderkuerzung-2027-ab-1-februar-heizungsfoerderung-gekuerzt/ | offen |
-| Mi 13.01.2027 | Wissen kompakt | Speicher | Gespeicherter Solarstrom darf ab 2027 vergütet eingespeist werden | SPEICHER | Verbraucherzentrale (s. o.) | offen |
+| Mi 13.01.2027 | Wissen kompakt | Speicher | Gespeicherter Solarstrom darf ab 2027 vergütet eingespeist werden, ausgezahlt wird erst, wenn die EU zustimmt (Stand 26.12.2026 offen, am Vortag prüfen) | SPEICHER | Verbraucherzentrale (s. o.) | offen |
 | Fr 15.01.2027 | Aus der Region | Vereinsaktion | Erinnerung 500 € für deinen Verein | VEREIN | eigenes Infoblatt | offen |
-| Mo 26.01.2027 | Zahl der Woche | Countdown | Noch 5 Tage: 16 % Klimabonus | WÄRME | ADAC (s. o.) | offen |
+| Mo 25.01.2027 | Zahl der Woche | Countdown | Noch 6 Tage: 16 % Klimabonus | WÄRME | ADAC (s. o.) | offen |
