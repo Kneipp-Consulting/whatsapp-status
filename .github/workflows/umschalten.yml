@@ -1,0 +1,59 @@
+name: Tagesbild umschalten
+
+# Mehrere Versuche pro Nacht, weil GitHub Zeitpläne verspätet starten oder auslassen kann.
+# Zeiten in UTC. Den Zieltag berechnet umschalten.py nach Berliner Zeit.
+on:
+  schedule:
+    - cron: "17 18 * * *"
+    - cron: "41 19 * * *"
+    - cron: "23 21 * * *"
+    - cron: "47 23 * * *"
+    - cron: "19 2 * * *"
+    - cron: "38 3 * * *"
+    - cron: "52 4 * * *"
+  push:
+    branches: [main]
+    paths: ["archiv/**", "stories/**", "umschalten.py", ".github/workflows/umschalten.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: umschalten
+
+jobs:
+  umschalten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Umschalten und pushen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for versuch in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard FETCH_HEAD
+            python3 umschalten.py
+            git add heute.jpg story.jpg story.txt
+            git diff --cached --quiet && exit 0
+            git commit -qm "Tagesbild umgeschaltet"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 10
+          done
+          exit 1
+      - name: Prüfen, ob das richtige Bild bereitliegt
+        run: python3 umschalten.py --pruefen
+      - name: Prüfen, ob die Adressen für das iPhone den neuen Stand liefern
+        run: |
+          for datei in heute.jpg story.jpg story.txt; do
+            for versuch in $(seq 1 14); do
+              curl -sf "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_REF_NAME/$datei" -o /tmp/abruf && cmp -s /tmp/abruf "$datei" && echo "$datei ist aktuell" && continue 2
+              sleep 30
+            done
+            echo "::error::$datei wird noch alt ausgeliefert"
+            exit 1
+          done
