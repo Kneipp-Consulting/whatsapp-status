@@ -12,7 +12,7 @@ on:
     - cron: "38 3 * * *"
     - cron: "52 4 * * *"
   push:
-    branches: [main]
+    branches: [main, claude/project-thread-3jjaa1]
     paths: ["archiv/**", "stories/**", "umschalten.py", ".github/workflows/umschalten.yml"]
   workflow_dispatch:
 
