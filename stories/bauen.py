@@ -12,6 +12,7 @@ import html, json, pathlib, shutil, subprocess, sys
 HIER = pathlib.Path(__file__).resolve().parent
 REPO = HIER.parent
 VORLAGE = REPO / "vorlage"
+PAUSE = "Heute keine Sticker-Story. Einfach abbrechen.\n"
 
 
 def seite(s):
@@ -37,7 +38,7 @@ def hinweis(s):
 
 def main(args):
     if args == ["--pause"]:
-        (REPO / "story.txt").write_text("Heute keine Sticker-Story. Einfach abbrechen.\n")
+        (REPO / "story.txt").write_text(PAUSE)
         return
     plan = {s["datum"]: s for s in json.loads((HIER / "plan.json").read_text())}
     if args[:1] == ["--live"]:
@@ -54,4 +55,5 @@ def main(args):
             tmp.unlink()
 
 
-main(sys.argv[1:])
+if __name__ == "__main__":
+    main(sys.argv[1:])

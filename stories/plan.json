@@ -10,7 +10,7 @@
  {"datum":"2027-01-12","pill":"QUIZ","headline":"Wie teuer war Strom am 3.\u00a0Dezember?","orange":"An der Börse, 16 bis 17 Uhr","klein":"","quelle":"Börsenpreis pro kWh ohne Netzentgelte und Steuern. Daten: aWATTar/EPEX Spot, 3.12.2026",
   "sticker":"Quiz","sticker_text":"Was schätzt du?","antworten":["34 ct","58 ct","94 ct"],"richtig":"94 ct"},
  {"datum":"2027-01-28","pill":"HEIZUNGSFÖRDERUNG","headline":"Noch 3 Tage.","orange":"Danach bis zu 1.435 € weniger","klein":"Für den höheren Zuschuss zur Wärmepumpe zählt der Tag, an dem dein Antrag bei der KfW eingeht.","quelle":"Beispiel: Selbstnutzer mit Klimabonus, ohne Einkommensbonus. KfW 458, Stand 26.12.2026",
-  "sticker":"Countdown","sticker_text":"Förder-Stichtag","antworten":[],"richtig":"","zusatz":"Datum: 31.1.2027"},
+  "sticker":"Countdown","sticker_text":"Förder-Stichtag","antworten":[],"richtig":"","zusatz":"Datum: 31.1.2027","gesperrt":"KfW-Stand am 27.1.2027 prüfen, dann dieses Feld entfernen"},
  {"datum": "2027-01-19", "pill": "QUIZ", "headline": "Was kostete Strom an Heiligabend an der Börse?", "orange": "In der günstigsten Viertelstunde", "klein": "", "quelle": "Börsenpreis pro kWh am 24.12.2026, ohne Netzentgelte und Steuern. Daten: stundenstrom.de", "sticker": "Quiz", "sticker_text": "Was schätzt du?", "antworten": ["0,1 ct", "8 ct", "23 ct"], "richtig": "0,1 ct"},
  {"datum": "2027-01-21", "pill": "UMFRAGE", "headline": "Hast du schon PV auf dem Dach?", "orange": "Tipp auf deine Antwort.", "klein": "", "quelle": "", "sticker": "Umfrage", "sticker_text": "PV auf dem Dach?", "antworten": ["Ja, mit Speicher", "Ja, ohne Speicher", "Ist geplant", "Nein"], "richtig": ""}
 ]
